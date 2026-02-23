@@ -1,0 +1,15 @@
+/* apointment */
+
+
+
+/* ===== APPOINTMENT CTA ===== */
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .appointment-box {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  
+}
